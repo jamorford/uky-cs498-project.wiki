@@ -1,0 +1,2 @@
+Connor:
+Since the last meeting, I have finished the Artifact and User Controller class implementations for database integration. Next I plan on finishing up the Artifact and User controller class test cases as they are almost complete. Some issues with the database connection are hindering me from finishing this.
