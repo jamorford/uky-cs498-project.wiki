@@ -1,4 +1,5 @@
 ## Topic 1
-We all talked about timing. I would say that one topic is splitting things into smaller pieces. I would say that we tried to implement too much.
+We all talked about timing. One thing we discussed is splitting tasks into smaller pieces, whether in tasks or just mentally, to avoid being overloaded. I would say that we tried to implement too much.
+
 ## Topic 2
-We should have had more meetings to make sure everyone was on the same page. We would often be confused about implementation.
+We should have had more meetings to make sure everyone was on the same page or had a more through sprint planning meeting. We all were often confused about implementation, which could have been avoided with some more discussion.
