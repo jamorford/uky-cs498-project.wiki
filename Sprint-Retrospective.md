@@ -11,7 +11,7 @@
 3. I spent a lot of time trying to understand the objection library. I should have looked up the documentation beforehand instead of trying brute-force implementation.
 4. I think we procrastinated a little too much and could have implemented sooner. This is probably mainly due to the spring being during midterm weeks.
 
-##Jonathan
+## Jonathan
 1. What went well: 
 Writing the actual controller classes was very straightforward and tools like GitHub made collaborating very easy.
 2. What did you learn: 
