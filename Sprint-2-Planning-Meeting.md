@@ -7,7 +7,7 @@
 
 # Meeting notes
 * We will again be using one branch per pull request per story item.
-* The second sprint will on Tuesday, November 19th.
+* The second sprint will end on Tuesday, November 19th.
 * All changes must be committed by Monday, November 18th.
 * Merge and review will take place on the 19th.
 * Daily standup meetings will take place on Tuesday, November 12th and Sunday, November 17th.
