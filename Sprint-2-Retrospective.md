@@ -1,0 +1,13 @@
+# Retrospective questions
+## Connor:
+1. The implementation of the Janitor class to sanitize attribute inputs went very well.
+2. I didn't necessarily learn anything new but I earned valuable experience with writing test cases for boundary value analysis.
+3. My first attempt to commit my 2 tasks could have gone better as I forgot to separate them into two separate commits.
+4. I don't think anything about this sprint needed to be changed. 
+
+## Jonathan:
+
+## David:
+
+
+# Topics:
