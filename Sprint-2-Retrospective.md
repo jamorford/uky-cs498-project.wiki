@@ -12,6 +12,10 @@
 4. **What would you like to change:** Work on making unit tests more modular instead of making lots of copies for readability and usability purposes.
 
 ## David:
+1. Contrary to the first coding phase, we did better at setting up more meetings and time to code together. We found solutions to problems that came up faster.
+2. I learned more about javascript and how to manipulate DOM elements.
+3. Even though we did better with scheduling meetings, we could still have met more to resist the temptation to procrastinate.
+4. I think we need to schedule more frequent meetings to keep everyone on the same page.
 
 
 # Topics:
