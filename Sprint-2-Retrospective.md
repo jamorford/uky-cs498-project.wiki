@@ -19,3 +19,15 @@
 
 
 # Topics:
+## What went well
+1. Modular code with the Janitor class was helpful
+2. More meetings and time to code together really helped
+## What did you learn
+1. Manipulating DOM with JavaScript
+2. Unit tests don't have to be implementation-specific
+## What could have gone better
+1. Cleaner code commits
+2. Documentation of common classes
+## What would you like to change
+1. Being proactive about scheduling meetings and making progress outside of them
+2. Modular/less redundant unit tests
