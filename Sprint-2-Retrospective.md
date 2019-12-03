@@ -6,10 +6,10 @@
 4. I think I could have been a bit more proactive outside our meetings with the coding aspect of this sprint. Other than that, I can't find any issues.
 
 ## Jonathan:
-**1. What went well:** More redundant code was combined into the Janitor class, which made implementation easy
-**2. What did you learn:** Unit tests don't have to stub every outside component to be effective and can be written in such a way that changing the implementation of the function being tested does not change the unit test outcome, as long as the function takes the same inputs and produces the same outputs.
-**3. What could have gone better:** It would have helped to talk more or documented about how previously written snippets were expected to be used. That would have cleared up some issues in code review.
-**4. What would you like to change:** Work on making unit tests more modular instead of making lots of copies for readability and usability purposes.
+1. **What went well:** More redundant code was combined into the Janitor class, which made implementation easy
+2. **What did you learn:** Unit tests don't have to stub every outside component to be effective and can be written in such a way that changing the implementation of the function being tested does not change the unit test outcome, as long as the function takes the same inputs and produces the same outputs.
+3. **What could have gone better:** It would have helped to talk more or documented about how previously written snippets were expected to be used. That would have cleared up some issues in code review.
+4. **What would you like to change:** Work on making unit tests more modular instead of making lots of copies for readability and usability purposes.
 
 ## David:
 
